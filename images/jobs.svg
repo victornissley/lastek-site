@@ -1,24 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="112" fill="#17191c"/>
-  <!-- board -->
-  <g transform="rotate(-8 256 360)">
-    <rect x="86" y="318" width="340" height="78" rx="10" fill="#c99a62"/>
-    <rect x="86" y="318" width="340" height="16" rx="8" fill="#ddb27a"/>
-    <g fill="none" stroke="#a8763f" stroke-width="5" stroke-linecap="round">
-      <path d="M120 356 C170 346 220 368 280 356 S370 350 400 360"/>
-      <path d="M130 378 C190 372 250 386 320 376"/>
+  <g transform="scale(3.6571)">
+    <rect x="30" y="34" width="84" height="74" rx="3" fill="#2f5f8f"/>
+    <path d="M30 52 L114 52 M30 70 L114 70 M30 88 L114 88 M51 34 L51 108 M72 34 L72 108 M93 34 L93 108" stroke="#5f8fbf" stroke-width="1"/>
+    <path d="M44 96 L44 56 L74 46 L100 56 L100 96 Z M60 96 L60 76 L84 76 L84 96" fill="none" stroke="#f3ecdc" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="22" y="30" width="12" height="82" rx="6" fill="#244c73"/>
+    <g transform="rotate(-40 98 100)">
+      <rect x="76" y="96" width="44" height="9" rx="2" fill="#d9a441"/>
+      <path d="M120 96 L130 100.5 L120 105 Z" fill="#f3ecdc"/>
+      <rect x="72" y="96" width="6" height="9" rx="2" fill="#9a2b3c"/>
     </g>
-    <circle cx="352" cy="372" r="8" fill="#a8763f"/>
   </g>
-  <!-- hammer -->
-  <g transform="rotate(-38 256 230)">
-    <rect x="240" y="150" width="34" height="210" rx="14" fill="#b07a45"/>
-    <rect x="240" y="300" width="34" height="60" rx="12" fill="#8c2f3c"/>
-    <path d="M168 108 h150 a12 12 0 0 1 12 12 v44 a12 12 0 0 1 -12 12 h-150 a12 12 0 0 1 -12 -12 v-44 a12 12 0 0 1 12 -12 z" fill="#c9ccd1"/>
-    <path d="M330 116 c34 6 54 26 60 58 c-22 -12 -40 -16 -60 -14 z" fill="#9ea3aa"/>
-    <rect x="156" y="108" width="174" height="14" rx="7" fill="#e4e6ea"/>
-  </g>
-  <!-- gold badge: job on track -->
-  <circle cx="392" cy="128" r="46" fill="#d9a441"/>
-  <path d="M370 130 l16 16 l28 -32" fill="none" stroke="#17191c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
