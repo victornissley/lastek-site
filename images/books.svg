@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#17191c"/>
+  <!-- pages edge -->
+  <path d="M150 112 h222 a14 14 0 0 1 14 14 v268 a14 14 0 0 1 -14 14 h-222 z" fill="#f3ecdc"/>
+  <g stroke="#cfc4aa" stroke-width="4">
+    <line x1="378" y1="132" x2="378" y2="394"/>
+    <line x1="370" y1="132" x2="370" y2="394"/>
+  </g>
+  <!-- cover -->
+  <rect x="126" y="96" width="236" height="300" rx="14" fill="#1f6f55"/>
+  <!-- spine -->
+  <rect x="126" y="96" width="46" height="300" rx="14" fill="#174f3d"/>
+  <rect x="158" y="96" width="14" height="300" fill="#174f3d"/>
+  <g fill="#d9a441">
+    <rect x="126" y="136" width="46" height="10"/>
+    <rect x="126" y="346" width="46" height="10"/>
+    <!-- corner protectors -->
+    <path d="M362 96 v50 l-50 -50 z" />
+    <path d="M362 396 v-50 l-50 50 z" />
+  </g>
+  <!-- label plate -->
+  <rect x="200" y="160" width="132" height="86" rx="8" fill="#f3ecdc"/>
+  <g stroke="#1f6f55" stroke-width="7" stroke-linecap="round">
+    <line x1="220" y1="184" x2="312" y2="184"/>
+    <line x1="220" y1="204" x2="290" y2="204"/>
+    <line x1="220" y1="224" x2="300" y2="224"/>
+  </g>
+  <!-- check mark badge: books balanced -->
+  <circle cx="330" cy="376" r="58" fill="#d9a441"/>
+  <path d="M302 378 l20 20 l36 -40" fill="none" stroke="#17191c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
